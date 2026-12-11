@@ -1,0 +1,14 @@
+分支测试文件（用于验证改动最终落到哪个分支）
+========================================
+
+创建时 HEAD 分支 : trae/agent-B9GA7j
+创建时 HEAD 提交 : 6a6595c
+创建时本地分支  : master / trae/agent-TevSs3 / trae/agent-B9GA7j
+沙箱 session    : 6b1a5ee698c4c24bdaea5ab6
+创建时间        : 2026-12-11 14:01:11 CST
+
+说明：
+- 本文件创建时故意不提交、不推送，留给平台在轮次结束时自动处理。
+- 下一轮请执行 `git ls-remote --heads origin`，观察哪个远端分支多了一个新提交：
+  * 若 trae/agent-B9GA7j 前进 -> 平台跟随当前 HEAD 提交；
+  * 若出现/前进 trae/agent-TevSs3 -> 平台按沙箱绑定分支提交，忽略了手动 checkout。
